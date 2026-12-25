@@ -1,0 +1,22 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment files (keep safe example templates tracked)
+.env*
+!.env.example
+!backend/.env.example
+
+# Python caches, virtualenvs, and local SQLite databases
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3

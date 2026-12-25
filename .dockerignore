@@ -1,0 +1,16 @@
+# Exclude secrets, local databases, caches, and virtualenvs from Docker image
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.git/
+.gitignore
+.DS_Store
+*.log

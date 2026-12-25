@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "A modern Indian food delivery storefront preview with a conversational meal assistant, restaurant discovery, dietary preferences, cart, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
